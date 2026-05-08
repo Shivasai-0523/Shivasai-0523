@@ -83,7 +83,9 @@ Building intelligent systems and transforming raw data into impactful insights t
 🔹 Applied data-driven decision-making for sustainable agricultural practices  
 
 ### ⚡ Tech Stack
-`Python` • `DBMS`
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBMS-4479A1?style=for-the-badge"/>
+
 
 ---
 
@@ -94,7 +96,8 @@ Building intelligent systems and transforming raw data into impactful insights t
 🔹 Designed a structured and efficient examination workflow system  
 
 ### ⚡ Tech Stack
-`Python` • `SQL` • `Web Technologies`
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBMS-4479A1?style=for-the-badge"/>
 
 ---
 
@@ -105,7 +108,9 @@ Building intelligent systems and transforming raw data into impactful insights t
 🔹 Developed a smart control system using Arduino Uno  
 
 ### ⚡ Tech Stack
-`Arduino Uno` • `IoT` • `Sensors`
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Neural_Networks-0A66C2?style=for-the-badge"/>
 
 ---
 
