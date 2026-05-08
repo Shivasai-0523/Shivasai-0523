@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Shivasai-0523/Shivasai-0523/main/github.webp" width="80%" alt="Banner"/>
+  <img src="https://raw.githubusercontent.com/Shivasai-0523/Shivasai-0523/main/github.webp" width="40%" alt="Banner"/>
 </p>
 
 <h1 align="center">I'm Uppuluri Shivasai</h1>
