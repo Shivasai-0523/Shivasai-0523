@@ -47,7 +47,7 @@ Building intelligent systems and transforming raw data into impactful insights t
 
 ### 👩‍💻 Programming Languages
 <p>
-<img src="https://skillicons.dev/icons?i=python,c,mysql"/>
+<img src="https://skillicons.dev/icons?i=python,mysql"/>
 </p>
 
 ### 📊 Data Analytics & Visualization
