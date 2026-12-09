@@ -66,6 +66,7 @@ Building intelligent systems and transforming raw data into impactful insights t
 ### 📚 Core Concepts
 <p>
 <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Neural_networks-336791?style=for-the-badge" />
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DBMS-4479A1?style=for-the-badge"/>
 </p>
